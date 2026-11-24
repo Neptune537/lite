@@ -365,11 +365,11 @@ impl Default for ClubState {
 
         let primary_club = RegisteredClub {
             club_id: "club_team7_hq".into(),
-            name: "Team 7 Headquarters Enclave".into(),
+            name: "Kuroshio Fortress".into(),
             callsign: "TEAM-7-HQ".into(),
             home_node_id: "team7-node-alpha".into(),
             office_geo,
-            suite_label: "Suite 700 (Executive Triad Enclave)".into(),
+            suite_label: "Fortress Command Wing".into(),
             user_role: OfficerRole::TeamDirector,
             member_count: 7,
             active_daemons: 4,
@@ -872,7 +872,7 @@ impl ClubState {
         ui.group(|ui| {
             ui.horizontal(|ui| {
                 ui.label(egui::RichText::new("🏢 Headquarters Building Office:").strong().size(15.0));
-                ui.label(egui::RichText::new("SUITE 700 • ACTIVE ENCLAVE").color(egui::Color32::from_rgb(0, 229, 255)).strong());
+                ui.label(egui::RichText::new("KUROSHIO FORTRESS").color(egui::Color32::from_rgb(0, 229, 255)).strong());
             });
             let geo = self.building_office.anchor_geo;
             let ecef = self.building_office.anchor_ecef;
@@ -982,7 +982,7 @@ impl ClubState {
             ui.horizontal(|ui| {
                 ui.label(format!("Officer DID: {}", self.viewer_did));
                 ui.separator();
-                ui.label("Executive Enclave: Suite 700");
+                ui.label("Kuroshio Fortress Command Wing");
                 ui.separator();
                 ui.label(egui::RichText::new("Quorum Status: 7/7 Officers Seated (Quorum Met)").color(egui::Color32::GREEN).small());
             });
@@ -1060,7 +1060,7 @@ impl ClubState {
                     ui.end_row();
 
                     ui.label("Acoustic Reverberation:");
-                    ui.label("Sabine RT60: 0.45s • Room: Suite 700");
+                    ui.label("Sabine RT60: 0.45s • Room: Fortress Command");
                     ui.end_row();
 
                     ui.label("Sentry Canary Attestation:");
@@ -1167,7 +1167,7 @@ impl ClubState {
         ui.group(|ui| {
             ui.horizontal(|ui| {
                 ui.label(egui::RichText::new("🏢 Headquarters Building Office:").strong().size(15.0));
-                ui.label(egui::RichText::new("SUITE 700 • ACTIVE ENCLAVE").color(egui::Color32::from_rgb(0, 229, 255)).strong());
+                ui.label(egui::RichText::new("KUROSHIO FORTRESS").color(egui::Color32::from_rgb(0, 229, 255)).strong());
             });
             let geo = self.building_office.anchor_geo;
             ui.label(format!("Physical Location: {:.4}° N, {:.4}° E • Roppongi Headquarters Tower • Floor 7", geo.lat_deg, geo.lon_deg));

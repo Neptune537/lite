@@ -584,7 +584,7 @@ impl Default for LemuriaNativeApp {
             venue_broadcasts: vec![
                 LiveVenueBroadcast {
                     venue_id: "office_team7_01".into(),
-                    title: "Headquarters Building: Suite 700 (Team 7 Office)".into(),
+                    title: "Kuroshio Fortress".into(),
                     venue_type_label: "🏢 1:1 Enclave Office & Cornerstone Triad".into(),
                     coord: office_coord,
                     broadcaster_callsign: "Team 7 Triad [Triton • Ursula • Sebastian]".into(),
@@ -891,6 +891,9 @@ impl eframe::App for LemuriaNativeApp {
                     MarketplaceTab::TheaterRadio => {
                         self.render_theater_radio_tab(ui, form_factor);
                     }
+                    MarketplaceTab::CinemaTheater => {
+                        ui.label("Cinema Theater is available in HeavenlyBound.");
+                    }
                     MarketplaceTab::Marketplace => {
                         self.render_marketplace_tab(ui, form_factor);
                     }
@@ -1047,8 +1050,8 @@ impl LemuriaNativeApp {
 
             ui.add_space(8.0);
             ui.horizontal_wrapped(|ui| {
-                if ui.button("🏢 Lock Waypoint: Team 7 Headquarters Office").clicked() {
-                    let dest = Wgs84GeoCoord::new(35.6586, 139.7454, 42.0);
+                if ui.button("🏢 Lock Waypoint: Kuroshio Fortress").clicked() {
+                    let dest = AnchoredSpatialOverlay::team7_headquarters_office().anchor_geo;
                     let dist_km = self.current_coord.haversine_distance_meters(&dest) / 1000.0;
                     self.active_route = TacticalRouteSpline::new(vec![self.current_coord, dest]);
                     self.last_status_message = format!("Locked Waypoint: Team 7 Office ({:.2} km away)", dist_km);
@@ -2686,7 +2689,7 @@ mod tests {
 
         // Verify Team 7 Headquarters Office overlay entry
         let office = app.venue_broadcasts.iter().find(|v| v.venue_id == "office_team7_01").unwrap();
-        assert_eq!(office.title, "Headquarters Building: Suite 700 (Team 7 Office)");
+        assert_eq!(office.title, "Kuroshio Fortress");
         assert!(matches!(office.spatial_overlay.overlay_kind, SpatialOverlayKind::RealSiteGroundedVenue(_)));
 
         // Verify the Stadium Battle Arena broadcast entry

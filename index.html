@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kuroshio Office • 3D Spatial Command & Kuroshio Studio (tr7n7t7.com)</title>
+    <title>Kuroshio Boardroom • 3D Spatial Command & Kuroshio Studio (tr7n7t7.com)</title>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" crossorigin="anonymous"></script>
     <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js" crossorigin="anonymous"></script>
     <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js" crossorigin="anonymous"></script>
@@ -1101,11 +1101,11 @@
         <div class="top-left">
             <div class="brand-mark">
                 <div class="cube-icon">🧊</div>
-                <span>Kuroshio Office</span>
+                <span>Kuroshio Boardroom</span>
             </div>
             <button class="top-pill" id="embeddedResumeBtn" style="display:none;border-color:#22c55e;background:rgba(34,197,94,0.16);color:#86efac;font-weight:700;" onclick="resumeHeavenlyBound()">▶ Resume HeavenlyBound</button>
             <button class="top-pill" onclick="openMarketplaceModal()">🏪 Marketplace</button>
-            <button class="top-pill active" onclick="closeModal(); closeBlackboardModal(); exitStudioMode(); resetView(); setViewTab('btnViewOffice')">🏢 Kuroshio Office</button>
+            <button class="top-pill active" onclick="closeModal(); closeBlackboardModal(); exitStudioMode(); resetView(); setViewTab('btnViewOffice')">🏢 Kuroshio Boardroom</button>
             <button class="top-pill" onclick="openBlackboardModal()">📋 Strategy Blackboard</button>
             <button class="top-pill" style="border-color:#38bdf8;color:#38bdf8;" onclick="openLiteFeatureModal('globe')">🌐 Nautilus Globe</button>
             <button class="top-pill" style="border-color:#a855f7;color:#c084fc;" onclick="openLiteFeatureModal('radio')">📻 Theater Radio</button>
@@ -1139,7 +1139,7 @@
             <div class="nav-scroll">
                 <div class="nav-group-label">HOME</div>
                 <div class="rail-item" onclick="setActiveNav(this); closeBlackboardModal(); exitStudioMode(); resetView(); openOverviewModal()"><span>🏠</span> Overview</div>
-                <div class="rail-item active" id="navOffice" onclick="setActiveNav(this); closeModal(); closeBlackboardModal(); exitStudioMode(); resetView(); setViewTab('btnViewOffice')"><span>🧊</span> Kuroshio Office</div>
+                <div class="rail-item active" id="navOffice" onclick="setActiveNav(this); closeModal(); closeBlackboardModal(); exitStudioMode(); resetView(); setViewTab('btnViewOffice')"><span>🧊</span> Kuroshio Boardroom</div>
                 <div class="rail-item" id="navStudio" onclick="setActiveNav(this); closeModal(); closeBlackboardModal(); enterStudioMode()"><span>🎮</span> Kuroshio Studio</div>
                 <div class="rail-item" id="navBlackboard" onclick="setActiveNav(this); closeModal(); openBlackboardModal()"><span>📋</span> Blackboard</div>
 
@@ -1199,12 +1199,12 @@
             <div class="canvas-top-left">
                 <div class="crumb-pill">
                     <span style="color:var(--accent);">💠</span>
-                    <span>tr7n7t7.com • Kuroshio Office</span>
+                    <span>tr7n7t7.com • Kuroshio Boardroom</span>
                 </div>
                 <div class="view-switcher">
                     <button class="switch-btn" id="btnViewOrg" onclick="exitStudioMode(); toggleOrgDrawer(); setViewTab('btnViewOrg')">🏢 Organization</button>
                     <button class="switch-btn" id="btnViewGraph" onclick="exitStudioMode(); focusOverhead(); setViewTab('btnViewGraph')">🕸️ Graph</button>
-                    <button class="switch-btn active" id="btnViewOffice" onclick="exitStudioMode(); resetView(); setViewTab('btnViewOffice')">🧊 Kuroshio Office</button>
+                    <button class="switch-btn active" id="btnViewOffice" onclick="exitStudioMode(); resetView(); setViewTab('btnViewOffice')">🧊 Kuroshio Boardroom</button>
                     <button class="switch-btn" id="btnViewStudio" onclick="enterStudioMode()">🎮 Kuroshio Studio</button>
                     <button class="switch-btn" id="btnViewBlackboard" onclick="openBlackboardModal()">📋 Blackboard</button>
                 </div>
@@ -3017,7 +3017,7 @@
             a.href = url;
             a.download = `kuroshio-office-snapshot-${Date.now()}.png`;
             a.click();
-            showToast('Captured Kuroshio Office Snapshot!');
+            showToast('Captured Kuroshio Boardroom Snapshot!');
         }
 
         function initWebSpeech() {
@@ -6716,14 +6716,14 @@ pub fn boot_tr7n7y7_kuroshio_studio() -> Result<(), Box<dyn std::error::Error>> 
                     };
                 }
                 return {
-                    reply: `Copy that from ${m.name} (${m.freqHz} Hz, ${m.windowUtc}): handling "${clean}" in Kuroshio Office Studio right alongside Deck ${activeDeck} (${liveSong}).`,
+                    reply: `Copy that from ${m.name} (${m.freqHz} Hz, ${m.windowUtc}): handling "${clean}" in Kuroshio Boardroom Studio right alongside Deck ${activeDeck} (${liveSong}).`,
                     bubble: shortenTrackLabel(clean, 22),
                     activity: `${m.name}: ${shortenTrackLabel(clean, 30)}`,
                     status: slot === 'on_air' ? 'working' : 'available'
                 };
             }
 
-            const emp = WORKFORCE[empId] || { name: empId, role: 'Agent', room: 'Kuroshio Office', node: 'Local Node' };
+            const emp = WORKFORCE[empId] || { name: empId, role: 'Agent', room: 'Kuroshio Boardroom', node: 'Local Node' };
             const isRoamer = empId === 'echo' || empId === 'kraken';
             const isGreeting = lower.includes('how are you') || lower === 'hi' || lower === 'hey' || lower.startsWith('hello') || lower.includes('doing today') || lower.includes("what's up");
             if (lower.includes('radio') || lower.includes('song') || lower.includes('station') || lower.includes('playing')) {
@@ -6736,7 +6736,7 @@ pub fn boot_tr7n7y7_kuroshio_studio() -> Result<(), Box<dyn std::error::Error>> 
             }
             if (isGreeting) {
                 const reply = empId === 'echo'
-                    ? "Doing great! I'm roaming the Kuroshio Office studio right now working on Kuroshio Studio gizmos, .ply splat assets, and tr7n7t7.com brand design. What should we build next?"
+                    ? "Doing great! I'm roaming the Kuroshio Boardroom studio right now working on Kuroshio Studio gizmos, .ply splat assets, and tr7n7t7.com brand design. What should we build next?"
                     : `Doing great! I'm ${emp.name} (${emp.role}) on ${emp.node}. Let me know what you need!`;
                 return {
                     reply,
@@ -6859,7 +6859,7 @@ pub fn boot_tr7n7y7_kuroshio_studio() -> Result<(), Box<dyn std::error::Error>> 
             const working = Object.values(WORKFORCE).filter(a => a.status === 'working').length;
             const bbDone = blackboardItems.filter(c => c.status === 'done').length;
             const revText = document.getElementById('studioRevBadge')?.innerText || 'Rev #1';
-            openModalWith('Kuroshio Office Command Overview — tr7n7t7.com', `
+            openModalWith('Kuroshio Boardroom Command Overview — tr7n7t7.com', `
                 <div class="ui-grid-3">
                     <div class="ui-card">
                         <div class="box-label">Active Workforce</div>
@@ -6927,7 +6927,7 @@ pub fn boot_tr7n7y7_kuroshio_studio() -> Result<(), Box<dyn std::error::Error>> 
                         <button class="ui-btn" onclick="focusAgentFromModal('${escHtml(a.id)}')">Focus 3D</button>
                     </div>`).join('');
 
-            openModalWith('Kuroshio Office Two-Way Chat & Voice Dispatch', `
+            openModalWith('Kuroshio Boardroom Two-Way Chat & Voice Dispatch', `
                 <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
                     <select id="chatModalTarget" class="studio-select" style="flex:1;min-width:220px;">
                         <option value="__ALL__" ${target === '__all__' ? 'selected' : ''}>📢 ALL TEAM 7 AGENTS (Broadcast)</option>
@@ -7003,7 +7003,7 @@ pub fn boot_tr7n7y7_kuroshio_studio() -> Result<(), Box<dyn std::error::Error>> 
                 { name: 'cyberpunk_city.glb', kind: '3D Mesh Asset', path: null, target: 'heavenlybound' },
                 { name: 'INFRASTRUCTURE_CLOUDFLARE_GUIDE.md', kind: 'Cloudflare Docs', path: null, target: null }
             ];
-            openModalWith('Kuroshio Office Sovereign Drive & Asset Vault', `
+            openModalWith('Kuroshio Boardroom Sovereign Drive & Asset Vault', `
                 <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
                     <span style="font-size:12px;color:var(--muted);">Mount: <b>Kuroshio Gyre / Lemuria Assets & Node Data</b></span>
                     <button class="ui-btn-solid" onclick="closeModal();enterStudioMode();setTimeout(()=>document.getElementById('studioFileInput').click(),250)">📦 Upload .glb / .ply</button>
@@ -7262,7 +7262,7 @@ pub fn boot_tr7n7y7_kuroshio_studio() -> Result<(), Box<dyn std::error::Error>> 
                     </div>
                 </div>`;
             }).join('');
-            openModalWith('Kuroshio Office Roster (Team 7 + Seven Daughters)', `
+            openModalWith('Kuroshio Boardroom Roster (Team 7 + Seven Daughters)', `
                 <div class="box-label">Team 7 Executive & Operations Agents (${Object.keys(WORKFORCE).length})</div>
                 <div class="ui-grid-2">${teamCards}</div>
                 <div class="box-label" style="margin-top:6px;">Seven Daughters Broadcast Hosts (${SEVEN_DAUGHTERS.length})</div>
@@ -7407,7 +7407,7 @@ pub fn boot_tr7n7y7_kuroshio_studio() -> Result<(), Box<dyn std::error::Error>> 
         async function openLogsModal() {
             openModalWith('System Telemetry & Audit Event Feed (/api/logs)', `
                 <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
-                    <span style="font-size:12px;color:var(--muted);">Live append-only audit log from Kuroshio Office backend</span>
+                    <span style="font-size:12px;color:var(--muted);">Live append-only audit log from Kuroshio Boardroom backend</span>
                     <div style="display:flex;gap:6px;">
                         <button class="ui-btn" onclick="sendAgentDirective('triton','Quorum heartbeat & integrity ping','Audit_Console').then(()=>openLogsModal())">⚡ Log Test Ping</button>
                         <button class="ui-btn-solid" onclick="openLogsModal()">↻ Refresh</button>
@@ -7515,7 +7515,7 @@ pub fn boot_tr7n7y7_kuroshio_studio() -> Result<(), Box<dyn std::error::Error>> 
         function openSettingsModal() {
             const fogVal = scene?.fog ? scene.fog.density : 0.011;
             const ambVal = ambientLightRef ? ambientLightRef.intensity : 0.95;
-            openModalWith('Kuroshio Office 3D Engine & Platform Settings', `
+            openModalWith('Kuroshio Boardroom 3D Engine & Platform Settings', `
                 <div class="ui-card">
                     <div class="box-label">3D Atmospheric Fog Density (${fogVal.toFixed(3)})</div>
                     <input type="range" min="0" max="0.03" step="0.002" value="${fogVal}" oninput="if(scene&&scene.fog){scene.fog.density=parseFloat(this.value);}">
@@ -7540,7 +7540,7 @@ pub fn boot_tr7n7y7_kuroshio_studio() -> Result<(), Box<dyn std::error::Error>> 
         }
 
         function exportFullStateJson() {
-            const payload = { office: 'Kuroshio Office', company: 'tr7n7y7', domain: 'tr7n7t7.com', workforce: WORKFORCE, studio_target: studioSceneTarget, studio_manifest: studioManifest, blackboard: blackboardItems };
+            const payload = { office: 'Kuroshio Boardroom', company: 'tr7n7y7', domain: 'tr7n7t7.com', workforce: WORKFORCE, studio_target: studioSceneTarget, studio_manifest: studioManifest, blackboard: blackboardItems };
             const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
             const url = URL.createObjectURL(blob);
             const a = document.createElement('a');
@@ -7548,22 +7548,22 @@ pub fn boot_tr7n7y7_kuroshio_studio() -> Result<(), Box<dyn std::error::Error>> 
             a.download = `kuroshio-office-state-${Date.now()}.json`;
             a.click();
             URL.revokeObjectURL(url);
-            showToast('Exported Kuroshio Office state bundle JSON');
+            showToast('Exported Kuroshio Boardroom state bundle JSON');
         }
 
         function openMarketplaceModal() {
-            openModalWith('Kuroshio Office & tr7n7y7 Storefront Marketplace', `
+            openModalWith('Kuroshio Boardroom & tr7n7y7 Storefront Marketplace', `
                 <div class="ui-grid-2">
                     <div class="ui-card"><strong style="color:#fff;">🏬 Sovereign Virtual Storefronts</strong><div style="font-size:11.5px;color:#cbd5e1;">Drop mobile .ply scans into Kuroshio Studio & sell via double-entry Coral Escrow on tr7n7t7.com.</div><button class="ui-btn-solid" onclick="closeModal();enterStudioMode()">Open in Kuroshio Studio</button></div>
                     <div class="ui-card"><strong style="color:#fff;">🎫 Ed25519 Club DoorPass Packs</strong><div style="font-size:11.5px;color:#cbd5e1;">Issue verifiable guild badges and encrypted Home Node access keys for founding members.</div><button class="ui-btn" onclick="closeModal();openBlackboardModal()">View Guild Bounties</button></div>
-                    <div class="ui-card"><strong style="color:#fff;">🧊 Sovereign Club-in-a-Box Pi 5 Kit</strong><div style="font-size:11.5px;color:#cbd5e1;">Pre-flashed LUKS Pi 5 running Kuroshio Office, Theater 24/7 Radio, and offline Studio baker.</div><button class="ui-btn" onclick="openBusinessModal()">Open SKU Economics</button></div>
+                    <div class="ui-card"><strong style="color:#fff;">🧊 Sovereign Club-in-a-Box Pi 5 Kit</strong><div style="font-size:11.5px;color:#cbd5e1;">Pre-flashed LUKS Pi 5 running Kuroshio Boardroom, Theater 24/7 Radio, and offline Studio baker.</div><button class="ui-btn" onclick="openBusinessModal()">Open SKU Economics</button></div>
                     <div class="ui-card"><strong style="color:#fff;">🦀 lemuria_engine & Goose SDK</strong><div style="font-size:11.5px;color:#cbd5e1;">Export deterministic rollback netcode, HZB occlusion, and WebGPU/Quest 3 packages.</div><button class="ui-btn" onclick="closeModal();openRustSnippetModal()">Export Rust SDK</button></div>
                 </div>
             `);
         }
 
         function openCreditsModal() {
-            openModalWith('Kuroshio Office Cluster Compute & Node Credits', `
+            openModalWith('Kuroshio Boardroom Cluster Compute & Node Credits', `
                 <div class="ui-card">
                     <div style="font-size:18px;font-weight:800;color:var(--accent);">504.9K Verified Node Compute Units • 100% Healthy</div>
                     <div style="font-size:12px;color:#cbd5e1;line-height:1.55;">
@@ -7577,7 +7577,7 @@ pub fn boot_tr7n7y7_kuroshio_studio() -> Result<(), Box<dyn std::error::Error>> 
         }
 
         function openHelpModal() {
-            openModalWith('Kuroshio Office 3D Controls & Keyboard Shortcuts', `
+            openModalWith('Kuroshio Boardroom 3D Controls & Keyboard Shortcuts', `
                 <div class="ui-grid-2">
                     <div class="ui-card"><strong style="color:#fff;">🖱️ 3D Camera & Agents</strong><div style="font-size:12px;color:#cbd5e1;line-height:1.6;">• Left Drag: Orbit Camera<br>• Right Drag: Pan Floor<br>• Mouse Wheel / +/-: Zoom<br>• Click Any Robot / DJ Host: Focus & Open Two-Way Talk Card<br>• Click 3D Blackboard: Open Strategy Board</div></div>
                     <div class="ui-card"><strong style="color:#fff;">🎮 Kuroshio Studio Gizmos</strong><div style="font-size:12px;color:#cbd5e1;line-height:1.6;">• <b>[W]</b>: Move X/Y/Z Axis Gizmo<br>• <b>[E]</b>: Rotate Axis Handle<br>• <b>[R]</b>: Scale Axis Handle<br>• Drop <b>.glb / .ply / .splat</b>: Auto-bake Meshlets & Convex Hull</div></div>
@@ -7586,12 +7586,12 @@ pub fn boot_tr7n7y7_kuroshio_studio() -> Result<(), Box<dyn std::error::Error>> 
         }
 
         function openAccountModal() {
-            openModalWith('Kuroshio Office Operator Workspace & Account', `
+            openModalWith('Kuroshio Boardroom Operator Workspace & Account', `
                 <div class="ui-card">
                     <div style="display:flex;align-items:center;gap:12px;">
                         <div class="user-avatar-badge" style="width:42px;height:42px;font-size:16px;">K</div>
                         <div>
-                            <div style="font-size:15px;font-weight:800;color:#fff;">Founder Operator • Kuroshio Office (tr7n7y7)</div>
+                            <div style="font-size:15px;font-weight:800;color:#fff;">Founder Operator • Kuroshio Boardroom (tr7n7y7)</div>
                             <div style="font-size:12px;color:var(--muted);">Workspace: Kuroshio Gyre &bull; Domain: tr7n7t7.com</div>
                         </div>
                     </div>
