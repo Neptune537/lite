@@ -6,7 +6,7 @@ Read [platform runtime status](../PLATFORM_RUNTIME_STATUS.md) for verified behav
 
 ## Build and run
 
-Keep the sibling `heavenlyBound` checkout present: Cargo path dependencies and embedded Earth textures require it. From this directory:
+Keep the sibling `heavenlyBound` checkout present (it is archived; the current game is `../reincarnated-in-a-different-world`, engine `../kuroshio-sdk`, but this crate still path-depends on the archive): Cargo path dependencies and embedded Earth textures require it. From this directory:
 
 ```powershell
 trunk build --release
